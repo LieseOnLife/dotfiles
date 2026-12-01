@@ -1,0 +1,1625 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>devices</key>
+	<array>
+		<dict>
+			<key>actionDisabled</key>
+			<false/>
+			<key>applications</key>
+			<array>
+				<dict>
+					<key>actions</key>
+					<array>
+						<dict>
+							<key>button</key>
+							<integer>288</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>48</integer>
+										<key>Keyname</key>
+										<string>tab</string>
+										<key>Modkeys</key>
+										<integer>393216</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>544</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>48</integer>
+										<key>Keyname</key>
+										<string>tab</string>
+										<key>Modkeys</key>
+										<integer>262144</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>1024</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string>w</string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>13</integer>
+										<key>Keyname</key>
+										<string>W</string>
+										<key>Modkeys</key>
+										<integer>1048576</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>1056</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string>w</string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>13</integer>
+										<key>Keyname</key>
+										<string>W</string>
+										<key>Modkeys</key>
+										<integer>1048576</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>2080</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Undefined</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>4128</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Undefined</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>8192</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string>w</string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>13</integer>
+										<key>Keyname</key>
+										<string>W</string>
+										<key>Modkeys</key>
+										<integer>1179648</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>8224</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Undefined</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>16416</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Undefined</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>32800</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Undefined</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>65568</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Undefined</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>131104</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Undefined</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>262176</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Undefined</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>524320</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Undefined</string>
+							</dict>
+						</dict>
+					</array>
+					<key>bookmark</key>
+					<data>
+					Ym9vayQDAAAAAAUQQAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAACgCAAAEAAAAAwMAAAACAAAM
+					AAAAAQEAAEFwcGxpY2F0aW9ucxEAAAABAQAA
+					R29vZ2xlIENocm9tZS5hcHAAAAAIAAAAAQYA
+					ABAAAAAkAAAACAAAAAQDAAATUgAAAAAAAAgA
+					AAAEAwAAj6QBAAAAAAAIAAAAAQYAAFAAAABg
+					AAAACAAAAAAEAABByEOB9oAAABgAAAABAgAA
+					AgAAAAAAAAAPAAAAAAAAAAAAAAAAAAAACAAA
+					AAEJAABmaWxlOi8vLwwAAAABAQAATWFjaW50
+					b3NoIEhECAAAAAQDAAAAkGKT5wAAAAgAAAAA
+					BAAAQcgzB2AAAAAkAAAAAQEAAEE2QUEzMDBC
+					LUUwMjktNDM2Ny1CNUUyLTdFODMyMkVGRjA5
+					NRgAAAABAgAAgQAAAAEAAADvEwAAAQAAAAAA
+					AAAAAAAAAQAAAAEBAAAvAAAAAAAAAAEFAADL
+					AAAAAQIAADdiNWUwYTBmMzBlYmI0YjQxNjM2
+					ZDQ1MjUwZDhkNDhhY2QzMzkyYjYzNjQ3YWEw
+					ODg4ZGYzZWVhYWY4Y2JmZDg7MDA7MDAwMDAw
+					MDA7MDAwMDAwMDA7MDAwMDAwMDA7MDAwMDAw
+					MDAwMDAwMDAxYTtjb20uYXBwbGUuYXBwLXNh
+					bmRib3gucmVhZDswMTswMTAwMDAwZDswMDAw
+					MDAwMDAwMDFhNDhmOzAwOy9hcHBsaWNhdGlv
+					bnMvZ29vZ2xlIGNocm9tZS5hcHAAALQAAAD+
+					////AQAAAAAAAAAOAAAABBAAAEAAAAAAAAAA
+					BRAAAHAAAAAAAAAAEBAAAJAAAAAAAAAAQBAA
+					AIAAAAAAAAAAAiAAAEABAAAAAAAABSAAALAA
+					AAAAAAAAECAAAMAAAAAAAAAAESAAAPQAAAAA
+					AAAAEiAAANQAAAAAAAAAEyAAAOQAAAAAAAAA
+					ICAAACABAAAAAAAAMCAAAEwBAAAAAAAAENAA
+					AAQAAAAAAAAAgfAAAFQBAAAAAAAA
+					</data>
+					<key>bundleID</key>
+					<string>com.google.Chrome</string>
+					<key>matchingKey</key>
+					<string>Google Chrome.app</string>
+					<key>name</key>
+					<string>Google Chrome.app</string>
+				</dict>
+				<dict>
+					<key>actions</key>
+					<array>
+						<dict>
+							<key>button</key>
+							<integer>1024</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string>w</string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>13</integer>
+										<key>Keyname</key>
+										<string>W</string>
+										<key>Modkeys</key>
+										<integer>1048576</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+					</array>
+					<key>bookmark</key>
+					<data>
+					Ym9vaxQDAAAAAAUQQAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAABgCAAAEAAAAAwMAAAACAAAM
+					AAAAAQEAAEFwcGxpY2F0aW9ucwkAAAABAQAA
+					aVRlcm0uYXBwAAAACAAAAAEGAAAQAAAAJAAA
+					AAgAAAAEAwAAE1IAAAAAAAAIAAAABAMAAL1l
+					AwAAAAAACAAAAAEGAABIAAAAWAAAAAgAAAAA
+					BAAAQchAzgwAAAAYAAAAAQIAAAIAAAAAAAAA
+					DwAAAAAAAAAAAAAAAAAAAAgAAAABCQAAZmls
+					ZTovLy8MAAAAAQEAAE1hY2ludG9zaCBIRAgA
+					AAAEAwAAAJBik+cAAAAIAAAAAAQAAEHIMwdg
+					AAAAJAAAAAEBAABBNkFBMzAwQi1FMDI5LTQz
+					NjctQjVFMi03RTgzMjJFRkYwOTUYAAAAAQIA
+					AIEAAAABAAAA7xMAAAEAAAAAAAAAAAAAAAEA
+					AAABAQAALwAAAAAAAAABBQAAwwAAAAECAAAz
+					ZjQxZDkxYmI1NjFjYzg4MWYwYzQ1MzI4MTBi
+					MDdiZjJlZTdkOTFlMmJmYmQxYzkzYTBjM2Zj
+					YzYwYTY4YzQ0OzAwOzAwMDAwMDAwOzAwMDAw
+					MDAwOzAwMDAwMDAwOzAwMDAwMDAwMDAwMDAw
+					MWE7Y29tLmFwcGxlLmFwcC1zYW5kYm94LnJl
+					YWQ7MDE7MDEwMDAwMGQ7MDAwMDAwMDAwMDAz
+					NjViZDswMDsvYXBwbGljYXRpb25zL2l0ZXJt
+					LmFwcAAAtAAAAP7///8BAAAAAAAAAA4AAAAE
+					EAAAOAAAAAAAAAAFEAAAaAAAAAAAAAAQEAAA
+					iAAAAAAAAABAEAAAeAAAAAAAAAACIAAAOAEA
+					AAAAAAAFIAAAqAAAAAAAAAAQIAAAuAAAAAAA
+					AAARIAAA7AAAAAAAAAASIAAAzAAAAAAAAAAT
+					IAAA3AAAAAAAAAAgIAAAGAEAAAAAAAAwIAAA
+					RAEAAAAAAAAQ0AAABAAAAAAAAACB8AAATAEA
+					AAAAAAA=
+					</data>
+					<key>bundleID</key>
+					<string>com.googlecode.iterm2</string>
+					<key>matchingKey</key>
+					<string>iTerm.app</string>
+					<key>name</key>
+					<string>iTerm.app</string>
+				</dict>
+				<dict>
+					<key>actions</key>
+					<array>
+						<dict>
+							<key>button</key>
+							<integer>2080</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string>1</string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>18</integer>
+										<key>Keyname</key>
+										<string>1</string>
+										<key>Modkeys</key>
+										<integer>1048576</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>4128</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string>a</string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>0</integer>
+										<key>Keyname</key>
+										<string>A</string>
+										<key>Modkeys</key>
+										<integer>1703936</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+					</array>
+					<key>bookmark</key>
+					<data>
+					Ym9va9ADAAAAAAQQMAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAAAAAAAAAAAAAAAAAwAIAAAQA
+					AAADAwAAAAIAAAUAAAABAQAAVXNlcnMAAAAK
+					AAAAAQEAAHNhamUubGllc2UAAAwAAAABAQAA
+					QXBwbGljYXRpb25zGgAAAAEBAABJbnRlbGxp
+					SiBJREVBIFVsdGltYXRlLmFwcAAAEAAAAAEG
+					AAAQAAAAIAAAADQAAABIAAAACAAAAAQDAAAl
+					QwAAAAAAAAgAAAAEAwAApD4EAAAAAAAIAAAA
+					BAMAADLiHgAAAAAACAAAAAQDAACJ5B4AAAAA
+					ABAAAAABBgAAhAAAAJQAAACkAAAAtAAAAAgA
+					AAAABAAAQcdMK19d7z4YAAAAAQIAAAIAAAAA
+					AAAADwAAAAAAAAAAAAAAAAAAAAgAAAAEAwAA
+					AgAAAAAAAAAEAAAAAwMAAPYBAAAIAAAAAQkA
+					AGZpbGU6Ly8vDAAAAAEBAABNYWNpbnRvc2gg
+					SEQIAAAABAMAAACQgpbnAAAACAAAAAAEAABB
+					xzWesIAAACQAAAABAQAAOURGREQ1QzUtMjY5
+					RC00NDcxLTgzMzEtRTQ5QjRGQzFBQUEzGAAA
+					AAECAACBAAAAAQAAAO8TAAABAAAAAAAAAAAA
+					AAABAAAAAQEAAC8AAAAAAAAAAQUAAOsAAAAB
+					AgAAYWYzNGY0Zjk1MmI5NzkxYTA5ZWRiMzgz
+					YmFiNmQ3MGQ5MTE3ZDc0YjlhZTdkNDExZmNl
+					MGU3OWFlNTYwYTA0NDswMDswMDAwMDAwMDsw
+					MDAwMDAwMDswMDAwMDAwMDswMDAwMDAwMDAw
+					MDAwMDIwO2NvbS5hcHBsZS5hcHAtc2FuZGJv
+					eC5yZWFkLXdyaXRlOzAxOzAxMDAwMDBlOzAw
+					MDAwMDAwMDAxZWU0ODk7MDE7L3VzZXJzL3Nh
+					amUubGllc2UvYXBwbGljYXRpb25zL2ludGVs
+					bGlqIGlkZWEgdWx0aW1hdGUuYXBwAADYAAAA
+					/v///wEAAAAAAAAAEQAAAAQQAABsAAAAAAAA
+					AAUQAADEAAAAAAAAABAQAADsAAAAAAAAAEAQ
+					AADcAAAAAAAAAAIgAAC4AQAAAAAAAAUgAAAo
+					AQAAAAAAABAgAAA4AQAAAAAAABEgAABsAQAA
+					AAAAABIgAABMAQAAAAAAABMgAABcAQAAAAAA
+					ACAgAACYAQAAAAAAADAgAADEAQAAAAAAAAHA
+					AAAMAQAAAAAAABHAAAAgAAAAAAAAABLAAAAc
+					AQAAAAAAABDQAAAEAAAAAAAAAIDwAADMAQAA
+					AAAAAA==
+					</data>
+					<key>bundleID</key>
+					<string>com.jetbrains.intellij</string>
+					<key>matchingKey</key>
+					<string>IntelliJ IDEA Ultimate.app</string>
+					<key>name</key>
+					<string>IntelliJ IDEA Ultimate.app</string>
+				</dict>
+				<dict>
+					<key>actions</key>
+					<array>
+						<dict>
+							<key>button</key>
+							<integer>256</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string></string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>27</integer>
+										<key>Keyname</key>
+										<string>-</string>
+										<key>Modkeys</key>
+										<integer>262144</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>288</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>123</integer>
+										<key>Keyname</key>
+										<string>←</string>
+										<key>Modkeys</key>
+										<integer>1572864</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>512</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string></string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>27</integer>
+										<key>Keyname</key>
+										<string>-</string>
+										<key>Modkeys</key>
+										<integer>393216</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>544</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>124</integer>
+										<key>Keyname</key>
+										<string>→</string>
+										<key>Modkeys</key>
+										<integer>1572864</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+					</array>
+					<key>bookmark</key>
+					<data>
+					Ym9vaywDAAAAAAUQQAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAADACAAAEAAAAAwMAAAACAAAM
+					AAAAAQEAAEFwcGxpY2F0aW9ucxYAAAABAQAA
+					VmlzdWFsIFN0dWRpbyBDb2RlLmFwcAAACAAA
+					AAEGAAAQAAAAJAAAAAgAAAAEAwAAks+SAAAA
+					AAAIAAAABAMAAGLbpwAAAAAACAAAAAEGAABU
+					AAAAZAAAAAgAAAAABAAAQcgfwEMAAAAYAAAA
+					AQIAAAIAAAAAAAAADwAAAAAAAAAAAAAAAAAA
+					AAgAAAABCQAAZmlsZTovLy8MAAAAAQEAAE1h
+					Y2ludG9zaCBIRAgAAAAEAwAAAJCClucAAAAI
+					AAAAAAQAAEHH9mT3gAAAJAAAAAEBAABFQzBB
+					MEQ4Ri03NzU2LTQ0QzEtQTc1NC1EMkY1NDYz
+					MkZGMkMYAAAAAQIAAIEAAAABAAAA7xMAAAEA
+					AAAAAAAAAAAAAAEAAAABAQAALwAAAAAAAAAB
+					BQAA0AAAAAECAABlZGVhYzcxMjMwOTQ1Mjhm
+					Nzg3MTFjMjAxODMxNDFkMjI2MTM1M2IxZmUz
+					OTk3ZDEwYWY1NmIwMjhlMTQ0NzNmOzAwOzAw
+					MDAwMDAwOzAwMDAwMDAwOzAwMDAwMDAwOzAw
+					MDAwMDAwMDAwMDAwMWE7Y29tLmFwcGxlLmFw
+					cC1zYW5kYm94LnJlYWQ7MDE7MDEwMDAwMGY7
+					MDAwMDAwMDAwMGE3ZGI2MjswMDsvYXBwbGlj
+					YXRpb25zL3Zpc3VhbCBzdHVkaW8gY29kZS5h
+					cHAAtAAAAP7///8BAAAAAAAAAA4AAAAEEAAA
+					RAAAAAAAAAAFEAAAdAAAAAAAAAAQEAAAlAAA
+					AAAAAABAEAAAhAAAAAAAAAACIAAARAEAAAAA
+					AAAFIAAAtAAAAAAAAAAQIAAAxAAAAAAAAAAR
+					IAAA+AAAAAAAAAASIAAA2AAAAAAAAAATIAAA
+					6AAAAAAAAAAgIAAAJAEAAAAAAAAwIAAAUAEA
+					AAAAAAAQ0AAABAAAAAAAAACB8AAAWAEAAAAA
+					AAA=
+					</data>
+					<key>bundleID</key>
+					<string>com.microsoft.VSCode</string>
+					<key>matchingKey</key>
+					<string>Visual Studio Code.app</string>
+					<key>name</key>
+					<string>Visual Studio Code</string>
+				</dict>
+				<dict>
+					<key>actions</key>
+					<array>
+						<dict>
+							<key>button</key>
+							<integer>256</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>33</integer>
+										<key>Keyname</key>
+										<string>[</string>
+										<key>Modkeys</key>
+										<integer>1572864</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>288</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>48</integer>
+										<key>Keyname</key>
+										<string>tab</string>
+										<key>Modkeys</key>
+										<integer>393216</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>512</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>30</integer>
+										<key>Keyname</key>
+										<string>]</string>
+										<key>Modkeys</key>
+										<integer>1572864</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>544</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>48</integer>
+										<key>Keyname</key>
+										<string>tab</string>
+										<key>Modkeys</key>
+										<integer>262144</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>1056</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string>w</string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>13</integer>
+										<key>Keyname</key>
+										<string>W</string>
+										<key>Modkeys</key>
+										<integer>1179648</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+					</array>
+					<key>bookmark</key>
+					<data>
+					Ym9va6gDAAAAAAUQQAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAAJQCAAAFAAAAAQEAAFVzZXJz
+					AAAACgAAAAEBAABzYWplLmxpZXNlAAAMAAAA
+					AQEAAEFwcGxpY2F0aW9ucwkAAAABAQAASGVy
+					ZHIuYXBwAAAAEAAAAAEGAAAEAAAAFAAAACgA
+					AAA8AAAACAAAAAQDAAAPUgAAAAAAAAgAAAAE
+					AwAAhugAAAAAAAAIAAAABAMAAOVeAwAAAAAA
+					CAAAAAQDAAD2T+YPAAAAABAAAAABBgAAaAAA
+					AHgAAACIAAAAmAAAAAgAAAAABAAAQcha3KwA
+					AAAYAAAAAQIAAAIAAAAAAAAADwAAAAAAAAAA
+					AAAAAAAAAAgAAAAEAwAAAgAAAAAAAAAEAAAA
+					AwMAAPYBAAAIAAAAAQkAAGZpbGU6Ly8vDAAA
+					AAEBAABNYWNpbnRvc2ggSEQIAAAABAMAAACQ
+					YpPnAAAACAAAAAAEAABByE7NwYAAACQAAAAB
+					AQAAQTZBQTMwMEItRTAyOS00MzY3LUI1RTIt
+					N0U4MzIyRUZGMDk1GAAAAAECAACBAAAAAQAA
+					AO8TAAABAAAAAAAAAAAAAAABAAAAAQEAAC8A
+					AAAAAAAAAQUAANoAAAABAgAAODRjOGU1NWU3
+					ODJiNmMyZjU1YTEwYWUwYjBjMmY1MzJmYzky
+					MmE3NGJlNTcxOGI5ZmE5YzViYmYzMzU5MTIy
+					YzswMDswMDAwMDAwMDswMDAwMDAwMDswMDAw
+					MDAwMDswMDAwMDAwMDAwMDAwMDIwO2NvbS5h
+					cHBsZS5hcHAtc2FuZGJveC5yZWFkLXdyaXRl
+					OzAxOzAxMDAwMDBkOzAwMDAwMDAwMGZlNjRm
+					ZjY7MzM7L3VzZXJzL3NhamUubGllc2UvYXBw
+					bGljYXRpb25zL2hlcmRyLmFwcAAAAMwAAAD+
+					////AQAAAAAAAAAQAAAABBAAAFAAAAAAAAAA
+					BRAAAKgAAAAAAAAAEBAAANAAAAAAAAAAQBAA
+					AMAAAAAAAAAAAiAAAJwBAAAAAAAABSAAAAwB
+					AAAAAAAAECAAABwBAAAAAAAAESAAAFABAAAA
+					AAAAEiAAADABAAAAAAAAEyAAAEABAAAAAAAA
+					ICAAAHwBAAAAAAAAMCAAAKgBAAAAAAAAAcAA
+					APAAAAAAAAAAEcAAABQAAAAAAAAAEsAAAAAB
+					AAAAAAAAgPAAALABAAAAAAAA
+					</data>
+					<key>bundleID</key>
+					<string>dev.herdr.app</string>
+					<key>matchingKey</key>
+					<string>Herdr.app</string>
+					<key>name</key>
+					<string>Herdr</string>
+				</dict>
+				<dict>
+					<key>actions</key>
+					<array>
+						<dict>
+							<key>button</key>
+							<integer>288</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>48</integer>
+										<key>Keyname</key>
+										<string>tab</string>
+										<key>Modkeys</key>
+										<integer>393216</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>544</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>48</integer>
+										<key>Keyname</key>
+										<string>tab</string>
+										<key>Modkeys</key>
+										<integer>262144</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>1024</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string>w</string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>13</integer>
+										<key>Keyname</key>
+										<string>W</string>
+										<key>Modkeys</key>
+										<integer>1048576</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+					</array>
+					<key>bookmark</key>
+					<data>
+					Ym9vaxgDAAAAAAUQQAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAABwCAAAEAAAAAwMAAAACAAAM
+					AAAAAQEAAEFwcGxpY2F0aW9ucwwAAAABAQAA
+					T2JzaWRpYW4uYXBwCAAAAAEGAAAQAAAAJAAA
+					AAgAAAAEAwAAE1IAAAAAAAAIAAAABAMAAG5s
+					AwAAAAAACAAAAAEGAABIAAAAWAAAAAgAAAAA
+					BAAAQchEljmtaNAYAAAAAQIAAAIAAAAAAAAA
+					DwAAAAAAAAAAAAAAAAAAAAgAAAABCQAAZmls
+					ZTovLy8MAAAAAQEAAE1hY2ludG9zaCBIRAgA
+					AAAEAwAAAJBik+cAAAAIAAAAAAQAAEHIMwdg
+					AAAAJAAAAAEBAABBNkFBMzAwQi1FMDI5LTQz
+					NjctQjVFMi03RTgzMjJFRkYwOTUYAAAAAQIA
+					AIEAAAABAAAA7xMAAAEAAAAAAAAAAAAAAAEA
+					AAABAQAALwAAAAAAAAABBQAAxgAAAAECAABj
+					MTQwZTUyZjlhNWRiOTkzMjc2Yjg0YWVhMWZl
+					YWI4YjM1MDljOGM4ZGM5MDliOTI1OWI2NzY4
+					NGY0MWM0Mjc4OzAwOzAwMDAwMDAwOzAwMDAw
+					MDAwOzAwMDAwMDAwOzAwMDAwMDAwMDAwMDAw
+					MWE7Y29tLmFwcGxlLmFwcC1zYW5kYm94LnJl
+					YWQ7MDE7MDEwMDAwMGQ7MDAwMDAwMDAwMDAz
+					NmM2ZTswMDsvYXBwbGljYXRpb25zL29ic2lk
+					aWFuLmFwcAAAALQAAAD+////AQAAAAAAAAAO
+					AAAABBAAADgAAAAAAAAABRAAAGgAAAAAAAAA
+					EBAAAIgAAAAAAAAAQBAAAHgAAAAAAAAAAiAA
+					ADgBAAAAAAAABSAAAKgAAAAAAAAAECAAALgA
+					AAAAAAAAESAAAOwAAAAAAAAAEiAAAMwAAAAA
+					AAAAEyAAANwAAAAAAAAAICAAABgBAAAAAAAA
+					MCAAAEQBAAAAAAAAENAAAAQAAAAAAAAAgfAA
+					AEwBAAAAAAAA
+					</data>
+					<key>bundleID</key>
+					<string>md.obsidian</string>
+					<key>matchingKey</key>
+					<string>Obsidian.app</string>
+					<key>name</key>
+					<string>Obsidian.app</string>
+				</dict>
+				<dict>
+					<key>actions</key>
+					<array>
+						<dict>
+							<key>button</key>
+							<integer>288</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>116</integer>
+										<key>Keyname</key>
+										<string>PgUp</string>
+										<key>Modkeys</key>
+										<integer>262144</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>544</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Keycode</key>
+										<integer>121</integer>
+										<key>Keyname</key>
+										<string>PgDn</string>
+										<key>Modkeys</key>
+										<integer>262144</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+					</array>
+					<key>bookmark</key>
+					<data>
+					Ym9vaxwDAAAAAAUQQAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+					AAAAAAAAAAAAACACAAAEAAAAAwMAAAACAAAM
+					AAAAAQEAAEFwcGxpY2F0aW9ucwsAAAABAQAA
+					RmlyZWZveC5hcHAACAAAAAEGAAAQAAAAJAAA
+					AAgAAAAEAwAAkE4MAAAAAAAIAAAABAMAAAuQ
+					AQAAAAAACAAAAAEGAABIAAAAWAAAAAgAAAAA
+					BAAAQcdmFk6AAAAYAAAAAQIAAAIAAAAAAAAA
+					DwAAAAAAAAAAAAAAAAAAAAgAAAABCQAAZmls
+					ZTovLy8MAAAAAQEAAE1hY2ludG9zaCBIRAgA
+					AAAEAwAAAJCClucAAAAIAAAAAAQAAEHHVjz1
+					gAAAJAAAAAEBAABFQzBBMEQ4Ri03NzU2LTQ0
+					QzEtQTc1NC1EMkY1NDYzMkZGMkMYAAAAAQIA
+					AIEAAAABAAAA7xMAAAEAAAAAAAAAAAAAAAEA
+					AAABAQAALwAAAAAAAAABBQAAywAAAAECAAAy
+					OGM5NDIzMTk2NmExN2ZlYTZhMzE2NmZkODE1
+					YTE3MWU3YTQzYTI0YWZhNDZiYjE3MjhmMGUw
+					Y2YzZTg3MDYzOzAwOzAwMDAwMDAwOzAwMDAw
+					MDAwOzAwMDAwMDAwOzAwMDAwMDAwMDAwMDAw
+					MjA7Y29tLmFwcGxlLmFwcC1zYW5kYm94LnJl
+					YWQtd3JpdGU7MDE7MDEwMDAwMGY7MDAwMDAw
+					MDAwMDAxOTAwYjs0ZjsvYXBwbGljYXRpb25z
+					L2ZpcmVmb3guYXBwAAC0AAAA/v///wEAAAAA
+					AAAADgAAAAQQAAA4AAAAAAAAAAUQAABoAAAA
+					AAAAABAQAACIAAAAAAAAAEAQAAB4AAAAAAAA
+					AAIgAAA4AQAAAAAAAAUgAACoAAAAAAAAABAg
+					AAC4AAAAAAAAABEgAADsAAAAAAAAABIgAADM
+					AAAAAAAAABMgAADcAAAAAAAAACAgAAAYAQAA
+					AAAAADAgAABEAQAAAAAAABDQAAAEAAAAAAAA
+					AIDwAABMAQAAAAAAAA==
+					</data>
+					<key>bundleID</key>
+					<string>org.mozilla.firefox</string>
+					<key>matchingKey</key>
+					<string>Firefox.app</string>
+					<key>name</key>
+					<string>Firefox</string>
+				</dict>
+				<dict>
+					<key>actions</key>
+					<array>
+						<dict>
+							<key>button</key>
+							<integer>8</integer>
+							<key>func</key>
+							<dict>
+								<key>Mission Op</key>
+								<string>Move Left a Space</string>
+								<key>Selector</key>
+								<string>Mission Control</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>16</integer>
+							<key>func</key>
+							<dict>
+								<key>Mission Op</key>
+								<string>Move Right a Space</string>
+								<key>Selector</key>
+								<string>Mission Control</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>128</integer>
+							<key>func</key>
+							<dict>
+								<key>Device Op</key>
+								<string>DPI Cycle</string>
+								<key>Selector</key>
+								<string>Device Control</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>256</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>System Control</string>
+								<key>System Op</key>
+								<string>Back</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>288</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>512</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>System Control</string>
+								<key>System Op</key>
+								<string>Forward</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>544</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>1024</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string>w</string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>13</integer>
+										<key>Keyname</key>
+										<string>W</string>
+										<key>Modkeys</key>
+										<integer>1048576</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>1056</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>2048</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>System Control</string>
+								<key>System Op</key>
+								<string>Launchpad</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>2080</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>4096</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Mission Control</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>4128</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>8192</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string>q</string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>12</integer>
+										<key>Keyname</key>
+										<string>Q</string>
+										<key>Modkeys</key>
+										<integer>1048576</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>8224</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>16416</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>32800</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>65568</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>131072</integer>
+							<key>func</key>
+							<dict>
+								<key>Music Op</key>
+								<string>Previous</string>
+								<key>Selector</key>
+								<string>Music Control</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>131104</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Music Fine-tune Volume</key>
+								<true/>
+								<key>Music Op</key>
+								<string>Volume Down</string>
+								<key>Selector</key>
+								<string>Music Control</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>262144</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Music Control</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>262176</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Music Op</key>
+								<string>Mute</string>
+								<key>Selector</key>
+								<string>Music Control</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>524288</integer>
+							<key>func</key>
+							<dict>
+								<key>Music Op</key>
+								<string>Next</string>
+								<key>Selector</key>
+								<string>Music Control</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>button</key>
+							<integer>524320</integer>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Music Fine-tune Volume</key>
+								<true/>
+								<key>Music Op</key>
+								<string>Volume Up</string>
+								<key>Selector</key>
+								<string>Music Control</string>
+							</dict>
+						</dict>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>Scroll</string>
+							</dict>
+							<key>scroll</key>
+							<string>Roll Down</string>
+						</dict>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>No Action</string>
+							</dict>
+							<key>scroll</key>
+							<string>Roll Left</string>
+						</dict>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>No Action</string>
+							</dict>
+							<key>scroll</key>
+							<string>Roll Right</string>
+						</dict>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>Scroll</string>
+							</dict>
+							<key>scroll</key>
+							<string>Roll Up</string>
+						</dict>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>Scroll</string>
+							</dict>
+							<key>scroll</key>
+							<string>Tilt Left</string>
+						</dict>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>Scroll</string>
+							</dict>
+							<key>scroll</key>
+							<string>Tilt Right</string>
+						</dict>
+					</array>
+				</dict>
+			</array>
+			<key>buttonCount</key>
+			<integer>20</integer>
+			<key>cursorSpeedDate</key>
+			<date>2026-10-23T13:36:49Z</date>
+			<key>cursorSpeeds</key>
+			<array>
+				<dict>
+					<key>color</key>
+					<data>
+					BAtzdHJlYW10eXBlZIHoA4QBQISEhAdOU0Nv
+					bG9yAISECE5TT2JqZWN0AIWEAWMBhARmZmZm
+					AIOBgIA+AQGG
+					</data>
+					<key>index</key>
+					<integer>0</integer>
+					<key>sensitivity</key>
+					<string>283</string>
+					<key>title</key>
+					<string>Favorite Settings 1</string>
+					<key>trackingSpeed</key>
+					<string>0.6875</string>
+					<key>visible</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>color</key>
+					<data>
+					BAtzdHJlYW10eXBlZIHoA4QBQISEhAdOU0Nv
+					bG9yAISECE5TT2JqZWN0AIWEAWMBhARmZmZm
+					AQAAAYY=
+					</data>
+					<key>index</key>
+					<integer>1</integer>
+					<key>sensitivity</key>
+					<string>400</string>
+					<key>title</key>
+					<string>Favorite Settings 2</string>
+					<key>trackingSpeed</key>
+					<string>0.6</string>
+					<key>visible</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>color</key>
+					<data>
+					BAtzdHJlYW10eXBlZIHoA4QBQISEhAdOU0Nv
+					bG9yAISECE5TT2JqZWN0AIWEAWMBhARmZmZm
+					AIOBgAA/AAGG
+					</data>
+					<key>index</key>
+					<integer>2</integer>
+					<key>sensitivity</key>
+					<string>400</string>
+					<key>title</key>
+					<string>Favorite Settings 3</string>
+					<key>trackingSpeed</key>
+					<string>0.7</string>
+					<key>visible</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>color</key>
+					<data>
+					BAtzdHJlYW10eXBlZIHoA4QBQISEhAdOU0Nv
+					bG9yAISECE5TT2JqZWN0AIWEAWMBhARmZmZm
+					AQABAYY=
+					</data>
+					<key>index</key>
+					<integer>3</integer>
+					<key>sensitivity</key>
+					<string>400</string>
+					<key>title</key>
+					<string>Favorite Settings 4</string>
+					<key>trackingSpeed</key>
+					<string>0.8</string>
+					<key>visible</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>color</key>
+					<data>
+					BAtzdHJlYW10eXBlZIHoA4QBQISEhAdOU0Nv
+					bG9yAISECE5TT2JqZWN0AIWEAWMBhARmZmZm
+					AIOBgAA/AQGG
+					</data>
+					<key>index</key>
+					<integer>4</integer>
+					<key>sensitivity</key>
+					<string>400</string>
+					<key>title</key>
+					<string>Favorite Settings 5</string>
+					<key>trackingSpeed</key>
+					<string>0.9</string>
+					<key>visible</key>
+					<true/>
+				</dict>
+			</array>
+			<key>expansionData</key>
+			<dict>
+				<key>dpiValues</key>
+				<array>
+					<dict>
+						<key>value</key>
+						<real>1330.928111587983</real>
+					</dict>
+					<dict>
+						<key>value</key>
+						<real>2756.4645922746781</real>
+					</dict>
+					<dict>
+						<key>value</key>
+						<real>4213.1169527897</real>
+					</dict>
+					<dict>
+						<key>default</key>
+						<true/>
+						<key>value</key>
+						<real>5616.9796137339063</real>
+					</dict>
+				</array>
+			</dict>
+			<key>hScrollOp</key>
+			<string>None</string>
+			<key>mid</key>
+			<integer>0</integer>
+			<key>pid</key>
+			<integer>49738</integer>
+			<key>pointerResolution</key>
+			<string>400</string>
+			<key>registryName</key>
+			<string>Logitech G600</string>
+			<key>transport</key>
+			<string>USB</string>
+			<key>vid</key>
+			<integer>1133</integer>
+			<key>viewScaleX</key>
+			<string>3.0</string>
+			<key>viewScaleY</key>
+			<string>1.0</string>
+		</dict>
+		<dict>
+			<key>applications</key>
+			<array>
+				<dict>
+					<key>actions</key>
+					<array>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>Scroll</string>
+							</dict>
+							<key>scroll</key>
+							<string>Roll Down</string>
+						</dict>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>Scroll</string>
+							</dict>
+							<key>scroll</key>
+							<string>Roll Left</string>
+						</dict>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>Scroll</string>
+							</dict>
+							<key>scroll</key>
+							<string>Roll Right</string>
+						</dict>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>Scroll</string>
+							</dict>
+							<key>scroll</key>
+							<string>Roll Up</string>
+						</dict>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>Scroll</string>
+							</dict>
+							<key>scroll</key>
+							<string>Tilt Left</string>
+						</dict>
+						<dict>
+							<key>func</key>
+							<dict>
+								<key>Delete protected</key>
+								<true/>
+								<key>Prefers to 2way scroll</key>
+								<true/>
+								<key>Selector</key>
+								<string>Scroll</string>
+							</dict>
+							<key>scroll</key>
+							<string>Tilt Right</string>
+						</dict>
+					</array>
+				</dict>
+			</array>
+			<key>buttonCount</key>
+			<integer>32</integer>
+			<key>cursorSpeedDate</key>
+			<date>2026-10-23T13:34:03Z</date>
+			<key>cursorSpeeds</key>
+			<array>
+				<dict>
+					<key>color</key>
+					<data>
+					BAtzdHJlYW10eXBlZIHoA4QBQISEhAdOU0Nv
+					bG9yAISECE5TT2JqZWN0AIWEAWMBhARmZmZm
+					AIOBgIA+AQGG
+					</data>
+					<key>index</key>
+					<integer>0</integer>
+					<key>sensitivity</key>
+					<string>400</string>
+					<key>title</key>
+					<string>Favorite Settings 1</string>
+					<key>trackingSpeed</key>
+					<string>0.5</string>
+					<key>visible</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>color</key>
+					<data>
+					BAtzdHJlYW10eXBlZIHoA4QBQISEhAdOU0Nv
+					bG9yAISECE5TT2JqZWN0AIWEAWMBhARmZmZm
+					AQAAAYY=
+					</data>
+					<key>index</key>
+					<integer>1</integer>
+					<key>sensitivity</key>
+					<string>400</string>
+					<key>title</key>
+					<string>Favorite Settings 2</string>
+					<key>trackingSpeed</key>
+					<string>0.6</string>
+					<key>visible</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>color</key>
+					<data>
+					BAtzdHJlYW10eXBlZIHoA4QBQISEhAdOU0Nv
+					bG9yAISECE5TT2JqZWN0AIWEAWMBhARmZmZm
+					AIOBgAA/AAGG
+					</data>
+					<key>index</key>
+					<integer>2</integer>
+					<key>sensitivity</key>
+					<string>400</string>
+					<key>title</key>
+					<string>Favorite Settings 3</string>
+					<key>trackingSpeed</key>
+					<string>0.7</string>
+					<key>visible</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>color</key>
+					<data>
+					BAtzdHJlYW10eXBlZIHoA4QBQISEhAdOU0Nv
+					bG9yAISECE5TT2JqZWN0AIWEAWMBhARmZmZm
+					AQABAYY=
+					</data>
+					<key>index</key>
+					<integer>3</integer>
+					<key>sensitivity</key>
+					<string>400</string>
+					<key>title</key>
+					<string>Favorite Settings 4</string>
+					<key>trackingSpeed</key>
+					<string>0.8</string>
+					<key>visible</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>color</key>
+					<data>
+					BAtzdHJlYW10eXBlZIHoA4QBQISEhAdOU0Nv
+					bG9yAISECE5TT2JqZWN0AIWEAWMBhARmZmZm
+					AIOBgAA/AQGG
+					</data>
+					<key>index</key>
+					<integer>4</integer>
+					<key>sensitivity</key>
+					<string>400</string>
+					<key>title</key>
+					<string>Favorite Settings 5</string>
+					<key>trackingSpeed</key>
+					<string>0.9</string>
+					<key>visible</key>
+					<true/>
+				</dict>
+			</array>
+			<key>mid</key>
+			<integer>0</integer>
+			<key>pid</key>
+			<integer>33575</integer>
+			<key>pointerResolution</key>
+			<string>400</string>
+			<key>registryName</key>
+			<string>Wireless Receiver</string>
+			<key>transport</key>
+			<string>USB</string>
+			<key>vid</key>
+			<integer>9354</integer>
+			<key>viewScaleX</key>
+			<string>3.0</string>
+			<key>viewScaleY</key>
+			<string>1.0</string>
+		</dict>
+	</array>
+	<key>modelVersion</key>
+	<string>s500c125</string>
+</dict>
+</plist>
