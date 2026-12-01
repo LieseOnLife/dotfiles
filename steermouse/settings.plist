@@ -645,6 +645,32 @@
 								</array>
 							</dict>
 						</dict>
+						<dict>
+							<key>button</key>
+							<integer>1056</integer>
+							<key>func</key>
+							<dict>
+								<key>Selector</key>
+								<string>Keyboard Shortcut</string>
+								<key>Shortcut List</key>
+								<array>
+									<dict>
+										<key>Character</key>
+										<string>w</string>
+										<key>Keyboard Layout</key>
+										<string>com.apple.keylayout.US</string>
+										<key>Keyboard Type</key>
+										<integer>40</integer>
+										<key>Keycode</key>
+										<integer>13</integer>
+										<key>Keyname</key>
+										<string>W</string>
+										<key>Modkeys</key>
+										<integer>1179648</integer>
+									</dict>
+								</array>
+							</dict>
+						</dict>
 					</array>
 					<key>bookmark</key>
 					<data>

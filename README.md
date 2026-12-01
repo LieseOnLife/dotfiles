@@ -283,7 +283,7 @@ dotfiles/
   swift ~/repos/dotfiles/steermouse/smsettings.swift import
   ```
 - On a new machine, re-enter the SteerMouse license after restoring
-- G600 profile for Herdr: G9 / G10 → previous / next space (`cmd-alt-[` / `cmd-alt-]`); special button + G9 / G10 → previous / next tab (`ctrl-shift-tab` / `ctrl-tab`)
+- G600 profile for Herdr: G9 / G10 → previous / next space (`cmd-alt-[` / `cmd-alt-]`); special button + G9 / G10 → previous / next tab (`ctrl-shift-tab` / `ctrl-tab`); special button + G11 → close the focused pane (`cmd-shift-w`: a split closes just that pane, a single-pane tab closes the tab, and the last tab of a space asks first because it closes the space)
 
 ## Updating
 
