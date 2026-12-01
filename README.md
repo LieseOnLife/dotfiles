@@ -36,6 +36,7 @@ Replacing standard Unix tools with modern alternatives:
 - **Auto-branch push** - Push commands automatically detect your current branch
 - **Quick config editing** - One-command access to edit any config file
 - **iTerm2 auto-sync** - Terminal settings automatically sync with dotfiles repo
+- **SteerMouse sync** - Mouse button mappings and per-app profiles, without the license
 
 ### Organized Configuration
 - `.zshenv` - Environment variables for every zsh (PATH, GOPATH, EDITOR, history)
@@ -50,6 +51,7 @@ Replacing standard Unix tools with modern alternatives:
 - `.p10k.zsh` - Powerlevel10k theme settings
 - `ssh_config` - SSH configuration
 - `iterm2/` - iTerm2 preferences (auto-synced)
+- `steermouse/` - SteerMouse settings export and the tool that syncs it
 
 ## Installation
 
@@ -238,7 +240,8 @@ dotfiles/
 ├── install_apps.sh        # Homebrew application installer
 ├── README.md              # This file
 ├── setup.sh               # Automated setup script
-└── ssh_config             # SSH configuration
+├── ssh_config             # SSH configuration
+└── steermouse/            # SteerMouse settings (settings.plist) and sync tool
 ```
 
 ## Requirements
@@ -267,6 +270,20 @@ dotfiles/
 - On new machines, `setup.sh` automatically configures iTerm2 to load from this folder
 - Your color schemes, key bindings, profiles, and all settings are automatically backed up!
 - Just restart iTerm2 after running setup and your settings will be restored
+
+### SteerMouse Sync
+- SteerMouse keeps its settings and its license in one binary file, so it can't be symlinked into a public repo
+- `steermouse/smsettings.swift` moves only the mouse settings (devices, app profiles, buttons, cursor speeds) in and out of `steermouse/settings.plist`; the license never leaves the machine
+- After changing settings in SteerMouse, save them to the repo:
+  ```bash
+  swift ~/repos/dotfiles/steermouse/smsettings.swift export
+  ```
+- To load the repo's settings (`setup.sh` does this when they differ); it quits and relaunches SteerMouse Manager and keeps the old settings in `Device.smsetting.backup`:
+  ```bash
+  swift ~/repos/dotfiles/steermouse/smsettings.swift import
+  ```
+- On a new machine, re-enter the SteerMouse license after restoring
+- G600 profile for Herdr: G9 / G10 → previous / next space (`cmd-alt-[` / `cmd-alt-]`); special button + G9 / G10 → previous / next tab (`ctrl-shift-tab` / `ctrl-tab`)
 
 ## Updating
 

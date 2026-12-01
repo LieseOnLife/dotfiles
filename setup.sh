@@ -138,6 +138,22 @@ echo -e "\n${YELLOW}Configuring Ghostty...${NC}"
 mkdir -p "$HOME/.config/ghostty"
 create_symlink "$DOTFILES_DIR/ghostty/config" "$HOME/.config/ghostty/config"
 
+# Restore SteerMouse button mappings and cursor speeds (license stays local)
+echo -e "\n${YELLOW}Configuring SteerMouse...${NC}"
+if [ -d "/Applications/SteerMouse.app" ]; then
+    SM_CURRENT="$(mktemp -t steermouse)"
+    if swift "$DOTFILES_DIR/steermouse/smsettings.swift" export "$SM_CURRENT" >/dev/null 2>&1 \
+        && cmp -s "$SM_CURRENT" "$DOTFILES_DIR/steermouse/settings.plist"; then
+        echo -e "${BLUE}→${NC} SteerMouse settings already match dotfiles (skipping)"
+    else
+        swift "$DOTFILES_DIR/steermouse/smsettings.swift" import
+        echo -e "${GREEN}✓${NC} SteerMouse settings restored"
+    fi
+    rm -f "$SM_CURRENT"
+else
+    echo -e "${BLUE}→${NC} SteerMouse not installed (skipping)"
+fi
+
 echo -e "\n${GREEN}✓ Setup complete!${NC}"
 echo -e "${YELLOW}Note: Run './install_apps.sh' to install/update all required applications.${NC}"
 echo -e "${YELLOW}Restart your terminal or run 'source ~/.zshrc' to apply changes.${NC}"
