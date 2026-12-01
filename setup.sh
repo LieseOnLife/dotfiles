@@ -144,12 +144,13 @@ if [ -d "/Applications/SteerMouse.app" ]; then
     SM_CURRENT="$(mktemp -t steermouse)"
     if swift "$DOTFILES_DIR/steermouse/smsettings.swift" export "$SM_CURRENT" >/dev/null 2>&1 \
         && cmp -s "$SM_CURRENT" "$DOTFILES_DIR/steermouse/settings.plist"; then
+        rm -f "$SM_CURRENT"
         echo -e "${BLUE}→${NC} SteerMouse settings already match dotfiles (skipping)"
     else
+        rm -f "$SM_CURRENT"
         swift "$DOTFILES_DIR/steermouse/smsettings.swift" import
         echo -e "${GREEN}✓${NC} SteerMouse settings restored"
     fi
-    rm -f "$SM_CURRENT"
 else
     echo -e "${BLUE}→${NC} SteerMouse not installed (skipping)"
 fi
